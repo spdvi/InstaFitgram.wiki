@@ -1,3 +1,0 @@
-# MANUAL DE USUARIO
-
-## 1. Login
