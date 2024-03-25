@@ -4,7 +4,7 @@
 
 En este manual podrás encontrar tanto la instalación rápida como el funcionamiento básico de la aplicación [InstaFitgram](https://github.com/spdvi/InstaFitgram).
 
-## PAGINA
+## PAGINAS
 
 1. INSTALACIÓN
 
