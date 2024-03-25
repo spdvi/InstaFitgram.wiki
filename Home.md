@@ -1,10 +1,11 @@
-# MANUAL DE USUARIO
+# Manual de Usuario
+Aplicación desarrollada por Castineira Manuel (temporalmente Miguel Óscar).
 
-## DESCRIPCIÓN
+## * Descripción
 
 En este manual podrás encontrar tanto la instalación rápida como el funcionamiento básico de la aplicación [InstaFitgram](https://github.com/spdvi/InstaFitgram).
 
-## PAGINAS
+## * Paginas del Manual
 
 1. INSTALACIÓN
 
