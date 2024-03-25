@@ -7,7 +7,7 @@ En este manual podrás encontrar tanto la instalación rápida como el funcionam
 
 ## * Paginas del Manual
 
-1. [nstalación](https://github.com/spdvi/InstaFitgram/wiki/INSTALACION)
+1. [Instalación](https://github.com/spdvi/InstaFitgram/wiki/INSTALACION)
 
 2. [Login](https://github.com/spdvi/InstaFitgram/wiki/LOGIN)
 
