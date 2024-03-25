@@ -10,3 +10,5 @@ En este manual podrás encontrar tanto la instalación rápida como el funcionam
 1. INSTALACIÓN
 
 2. LOGIN
+
+## * Preguntas Frecuentes
