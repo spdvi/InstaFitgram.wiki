@@ -13,4 +13,4 @@ En este manual podrás encontrar tanto la instalación rápida como el funcionam
 
 3. [Funcionamiento básico aplicación](https://github.com/spdvi/InstaFitgram/wiki/3.-FUNCIONAMIENTO-BASICO-APLICACION)
 
-## * Preguntas Frecuentes
+4. [Preguntas frecuentes](https://github.com/spdvi/InstaFitgram/wiki/4.-ERRORES-FRECUENTES)
